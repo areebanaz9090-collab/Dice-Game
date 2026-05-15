@@ -1,0 +1,41 @@
+body {
+    background: linear-gradient(120deg, #2ebdbd, #2a9873);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.box {
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(110, 10, 10, 0.1);
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 500px;
+}
+
+.dice {
+    font-size: 80px;
+    margin: 20px;
+}
+
+@media(max-width:576px){
+
+    h1{
+        font-size: 28px;
+    }
+
+    .dice{
+        font-size: 60px;
+        margin: 10px;
+    }
+
+    h2{
+        font-size: 22px;
+    }
+
+}
